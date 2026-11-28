@@ -2,7 +2,8 @@
 
 🌐 **Live Demo / Website:** [https://qmmalif.github.io/Photoporto/](https://qmmalif.github.io/Photoporto/)
 
-Website portofolio personal berbasis web statis responsif yang dirancang untuk menampilkan karya fotografi, profil diri, serta kumpulan mini-proyek pengembangan web interaktif dalam satu platform terpusat.
+## 📖 Deskripsi Proyek (Project Description)
+**Photoporto** adalah website portofolio personal berbasis web statis responsif yang dirancang untuk menampilkan karya fotografi, profil profesional, serta kumpulan mini-proyek pengembangan web interaktif dalam satu platform terpusat. Proyek ini dibangun dengan arsitektur SCSS modular dan JavaScript untuk memastikan tampilan tetap ringan, rapi, dan optimal diakses baik melalui perangkat *desktop* maupun *mobile*.
 
 ## 📌 Masalah (Problem)
 Karya fotografi, profil profesional, dan berbagai eksperimen pengembangan web sering kali tersebar di berbagai platform yang terpisah, sehingga menyulitkan calon klien, kolaborator, maupun perekrut untuk meninjau portofolio dan kemampuan teknis secara menyeluruh dalam satu tempat.
