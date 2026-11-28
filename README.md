@@ -32,18 +32,16 @@ Photoporto/
 │   └── webfonts/           # Aset font dan ikon
 ├── icon/                   # Favicon & ikon lintas platform (Android, Apple, MS)
 └── images/                 # Aset gambar latar dan koleksi foto galeri
+```
 
-⚙️ Cara Menjalankan Secara Lokal (How to Run)
+## ⚙️ Cara Menjalankan Secara Lokal (How to Run)
 Clone repositori ini ke komputer lokal:
+```git clone [https://github.com/qmmalif/Photoporto.git](https://github.com/qmmalif/Photoporto.git)```
 
-Bash
-git clone [https://github.com/qmmalif/Photoporto.git](https://github.com/qmmalif/Photoporto.git)
 Masuk ke direktori proyek:
+```cd Photoporto```
 
-Bash
-cd Photoporto
 Buka file index.html langsung di browser, atau jalankan menggunakan local development server (seperti ekstensi Live Server di VS Code atau Python HTTP server):
+```python3 -m http.server 8000```
 
-Bash
-python3 -m http.server 8000
-Akses melalui browser di alamat http://localhost:8000.
+Akses melalui browser di alamat ```http://localhost:8000```.
