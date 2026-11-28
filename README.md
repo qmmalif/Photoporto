@@ -37,7 +37,7 @@ Photoporto/
 ## ⚙️ Cara Menjalankan Secara Lokal (How to Run)
 Clone repositori ini ke komputer lokal:
 ```text
-git clone [https://github.com/qmmalif/Photoporto.git](https://github.com/qmmalif/Photoporto.git)
+git clone https://github.com/qmmalif/Photoporto.git
 ```
 
 Masuk ke direktori proyek:
